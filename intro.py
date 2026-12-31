@@ -12,3 +12,4 @@ avg=(phy+chem+math)/3
 
 print(full_name)
 print(avg)
+print("namaste")
